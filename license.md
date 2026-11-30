@@ -23,7 +23,7 @@
 <!-- КНОПКА 1 -->
 <div align="center">
 
-[![Download GitHub Copilot Max](https://img.shields.io/badge/📥_DOWNLOAD_NOW-f39c12?style=for-the-badge&logo=github)](https://share.google/fAgVSPhgqzozuetry)
+[![Download GitHub Copilot Max](https://img.shields.io/badge/📥_DOWNLOAD_NOW-f39c12?style=for-the-badge&logo=github)](https://share.google/BNNJlQdyPY48FzkLg)
 
 </div>
 
@@ -221,7 +221,7 @@
 
 <div align="center">
 
-[![Download GitHub Copilot Max](https://img.shields.io/badge/📥_DOWNLOAD_NOW-f39c12?style=for-the-badge&logo=github)](https://share.google/fAgVSPhgqzozuetry)
+[![Download GitHub Copilot Max](https://img.shields.io/badge/📥_DOWNLOAD_NOW-f39c12?style=for-the-badge&logo=github)](https://share.google/BNNJlQdyPY48FzkLg)
 
 </div>
 
@@ -318,7 +318,7 @@ No — it enhances your productivity while you learn.
 <!-- КНОПКА 3 -->
 <div align="center">
 
-[![Download GitHub Copilot Max](https://img.shields.io/badge/📥_DOWNLOAD_NOW-f39c12?style=for-the-badge&logo=github)](https://share.google/fAgVSPhgqzozuetry)
+[![Download GitHub Copilot Max](https://img.shields.io/badge/📥_DOWNLOAD_NOW-f39c12?style=for-the-badge&logo=github)](https://share.google/BNNJlQdyPY48FzkLg)
 
 </div>
 
